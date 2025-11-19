@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Questionario Profilazione Eventi</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+      max-width: 700px;
+      margin: auto;
+    }
+    h1, h2 {
+      color: #1a3e6e;
+    }
+    .section {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #cccccc;
+    }
+    button {
+      background: #1a3e6e;
+      color: white;
+      padding: 15px 20px;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>Profilazione Assicurativa Eventi</h1>
+<p>Compila questo questionario per ricevere una proposta personalizzata in base ai tuoi eventi e rischi.</p>
+
+<form>
+
+  <div class="section">
+    <h2>1. Anagrafica aziendale</h2>
+    <label>Partita IVA</label>
+    <input type="text" placeholder="Inserisci la Partita IVA" required />
+
+    <label>Conferma dati aziendali (da Kribi)</label>
+    <textarea placeholder="Ragione sociale, indirizzo, ATECO..."></textarea>
+  </div>
+
+  <div class="section">
+    <h2>2. Profilo eventi</h2>
+
+    <label>Tipologia principale di eventi</label>
+    <select>
+      <option>Concerti / Festival</option>
+      <option>Eventi sportivi</option>
+      <option>Fiere / Expo</option>
+      <option>Eventi aziendali</option>
+      <option>Eventi culturali</option>
+      <option>Altro</option>
+    </select>
+
+    <label>Numero medio eventi/anno</label>
+    <select>
+      <option>1–5</option>
+      <option>6–10</option>
+      <option>11–20</option>
+      <option>20+</option>
+    </select>
+
+    <label>Partecipanti medi per evento</label>
+    <select>
+      <option>&lt; 100</option>
+      <option>100–500</option>
+      <option>500–2.000</option>
+      <option>2.000–10.000</option>
+      <option>10.000+</option>
+    </select>
+
+    <label>Località tipiche</label>
+    <input type="text" />
+
+    <label>Stagionalità</label>
+    <select>
+      <option>Tutto l'anno</option>
+      <option>Primavera</option>
+      <option>Estate</option>
+      <option>Autunno</option>
+      <option>Inverno</option>
+    </select>
+
+    <label>Durata media</label>
+    <select>
+      <option>Poche ore</option>
+      <option>1 giorno</option>
+      <option>2–3 giorni</option>
+      <option>Oltre 3 giorni</option>
+    </select>
+
+  </div>
+
+  <div class="section">
+    <h2>3. Rischi da assicurare</h2>
+
+    <label><input type="checkbox" /> Eventi naturali</label>
+    <label><input type="checkbox" /> Emergenza sanitaria</label>
+    <label><input type="checkbox" /> Ordinanze pubbliche</label>
+    <label><input type="checkbox" /> Opzione pioggia</label>
+
+    <label>Altri rischi</label>
+    <textarea></textarea>
+  </div>
+
+  <div class="section">
+    <h2>4. Storico rischi / annullamenti</h2>
+
+    <label>Eventi annullati negli ultimi 5 anni?</label>
+    <select>
+      <option>Sì</option>
+      <option>No</option>
+    </select>
+
+    <label>Numero di annullamenti</label>
+    <input type="number" min="0" />
+
+    <label>Cause principali</label>
+    <textarea></textarea>
+
+    <label>Stima delle perdite (€)</label>
+    <input type="text" />
+  </div>
+
+  <div class="section">
+    <h2>5. Desideri di copertura</h2>
+
+    <label>Tipologia copertura</label>
+    <select>
+      <option>Evento singolo</option>
+      <option>Stagione alta</option>
+      <option>Annuale</option>
+    </select>
+
+    <label>Valore economico massimo (€)</label>
+    <input type="number" />
+
+    <label>Indennità desiderata</label>
+    <select>
+      <option>70%</option>
+      <option>80%</option>
+      <option>90%</option>
+      <option>100%</option>
+    </select>
+
+    <label>Tolleranza al rischio</label>
+    <select>
+      <option>Bassa</option>
+      <option>Media</option>
+      <option>Alta</option>
+    </select>
+  </div>
+
+  <button type="submit">Invia Questionario</button>
+</form>
+
+</body>
+</html>
